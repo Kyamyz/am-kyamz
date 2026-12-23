@@ -11,8 +11,6 @@ const socialLinks = [
     icon: "fa-brands fa-whatsapp",
     href: "https://whatsapp.com/channel/0029VbBhZWdGJP8HlbGaE63Q",
   },
-  { label: "TikTok", icon: "fa-brands fa-tiktok", href: "https://tiktok.com/@nimzz_bocil_pokemon" },
-  { label: "Telegram", icon: "fa-brands fa-telegram", href: "https://t.me/Kyamz4" },
   { label: "GitHub", icon: "fa-brands fa-github", href: "https://github.com/Kyamz-pemboy" },
 ];
 
@@ -77,7 +75,7 @@ function KontribusiPage() {
           <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
             Terhubung dengan Kyamz
           </p>
-          <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-2">
             {socialLinks.map((link) => (
               <a
                 key={link.label}
