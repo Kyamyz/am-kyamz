@@ -2,7 +2,7 @@
 
 # Alight Motion Premium Creator
 
-**Layanan gratis & unofficial** untuk aktivasi Alight Motion Premium, dibuat oleh **Nimzz**.
+**Layanan gratis & unofficial** untuk aktivasi Alight Motion Premium, dibuat oleh **Kyamz**.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![TanStack Start](https://img.shields.io/badge/TanStack-Start-FF4154?logo=reactrouter&logoColor=white)
@@ -35,11 +35,11 @@
 ## Tentang
 
 Website ini adalah **frontend** untuk API aktivasi Alight Motion Premium yang sudah tersedia di
-`https://am-premium-nimzz.vercel.app`. Website hanya mengintegrasikan endpoint resmi API
+`https://am-premium-kyamz.vercel.app`. Website hanya mengintegrasikan endpoint resmi API
 tersebut: mengirim *magic link* ke email pengguna, lalu memverifikasinya untuk mengaktifkan
 status Premium.
 
-Dibangun dengan **React 19 + TanStack Start (SSR)**, dan dilengkapi asisten chat AI ("Nimzz AI")
+Dibangun dengan **React 19 + TanStack Start (SSR)**, dan dilengkapi asisten chat AI ("Kyamz AI")
 untuk membantu pengguna yang stuck di tengah proses aktivasi.
 
 ## Fitur & Halaman
@@ -54,9 +54,9 @@ untuk membantu pengguna yang stuck di tengah proses aktivasi.
 | `/status` | Cek status API (online/offline, versi, uptime) + info paket |
 | `/sistem` | Penjelasan cara kerja sistem & alur data |
 | `/donasi` | Donasi sukarela via QRIS + upload bukti transfer (dikirim ke Telegram) |
-| `/api/nimzz-ai` | Endpoint chat streaming untuk asisten "Nimzz AI" |
+| `/api/kyamz-ai` | Endpoint chat streaming untuk asisten "Kyamz AI" |
 
-**Nimzz AI** — chatbot bawaan (`NimzzAI.tsx`) yang fokus bantu user yang stuck (paling sering di
+**Kyamz AI** — chatbot bawaan (`KyamzAI.tsx`) yang fokus bantu user yang stuck (paling sering di
 step "cari magic link di email"), dilengkapi filter kata kasar, filter anti-jailbreak, dan rate
 limit per-IP di sisi server.
 
@@ -79,7 +79,7 @@ limit per-IP di sisi server.
 ## Instalasi
 
 ```bash
-git clone https://github.com/NimzzAI/Alight-motion-premium-website.git
+git clone https://github.com/KyamzAI/Alight-motion-premium-website.git
 cd am-premium-website
 npm install
 ```
@@ -131,7 +131,7 @@ src/
   components/
     site/                  Navbar, Footer, BottomNav, WelcomeModal, ActivationFlow,
                             ApiStatusCard, ApiStatusDot, DonationForm, Disclaimer,
-                            AfterSuccess, NimzzAI
+                            AfterSuccess, KyamzAI
     ui/                    komponen dasar shadcn/ui (button, input, dialog, accordion, ...)
   config/
     api.ts                 URL & daftar endpoint API backend
@@ -141,7 +141,7 @@ src/
   lib/
     am-api.functions.ts       server function: health, info, send-link, verify
     donation.functions.ts     server function: kirim bukti transfer donasi ke Telegram
-    unlimitedai.ts            client streaming ke provider AI untuk Nimzz AI
+    unlimitedai.ts            client streaming ke provider AI untuk Kyamz AI
     error-capture.ts / error-page.ts / error-reporting.ts   penanganan error SSR
   routes/
     __root.tsx             layout global (navbar, footer, metadata, font)
@@ -153,7 +153,7 @@ src/
     status.tsx              API status + info paket
     sistem.tsx              Tentang sistem + diagram alur
     donasi.tsx               Halaman donasi (QRIS + upload bukti)
-    api/nimzz-ai.ts          Endpoint chat streaming Nimzz AI
+    api/kyamz-ai.ts          Endpoint chat streaming Kyamz AI
   styles.css               design system (warna, radius, animasi, font)
 ```
 
@@ -177,7 +177,7 @@ src/
 - Magic link hanya dikirim sekali ke API untuk diverifikasi, tidak disimpan.
 - `TELEGRAM_BOT_TOKEN` & `TELEGRAM_CHAT_ID` hanya boleh diset lewat environment variable hosting,
   jangan pernah di-hardcode atau ikut commit.
-- Endpoint `/api/nimzz-ai` punya rate limit per-IP serta filter kata kasar & anti-jailbreak
+- Endpoint `/api/kyamz-ai` punya rate limit per-IP serta filter kata kasar & anti-jailbreak
   sederhana.
 
 ## Disclaimer
@@ -192,4 +192,4 @@ lisensi terbuka sebelum di-publish.
 
 ---
 
-Dibuat dengan ❤️ oleh **Nimzz**.
+Dibuat dengan ❤️ oleh **Kyamz**.
