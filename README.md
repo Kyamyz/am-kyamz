@@ -35,7 +35,7 @@
 ## Tentang
 
 Website ini adalah **frontend** untuk API aktivasi Alight Motion Premium yang sudah tersedia di
-`https://am-premium-kyamz.vercel.app`. Website hanya mengintegrasikan endpoint resmi API
+`https://am-premium-nimzz.vercel.app`. Website hanya mengintegrasikan endpoint resmi API
 tersebut: mengirim *magic link* ke email pengguna, lalu memverifikasinya untuk mengaktifkan
 status Premium.
 
@@ -79,8 +79,8 @@ limit per-IP di sisi server.
 ## Instalasi
 
 ```bash
-git clone https://github.com/KyamzAI/Alight-motion-premium-website.git
-cd am-premium-website
+git clone https://github.com/Kyamyz/am-kyamz.git
+cd am-kyamz
 npm install
 ```
 
