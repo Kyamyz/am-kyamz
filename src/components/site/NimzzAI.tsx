@@ -4,12 +4,12 @@ import { Button } from "@/components/ui/button";
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
 
-const STORAGE_KEY = "nimzz_ai_chat_history";
+const STORAGE_KEY = "kyamz_ai_chat_history";
 
 const INITIAL_MESSAGE: ChatMessage = {
   role: "assistant",
   content:
-    "Haii, aku Nimzz AI \u{1F44B} Kalau kamu stuck pas proses aktivasi \u2014 terutama bagian abis kirim link, harus ngapain \u2014 tanya aku aja di sini, aku bantu step by step.",
+    "Haii, aku Kyamz AI \u{1F44B} Kalau kamu stuck pas proses aktivasi \u2014 terutama bagian abis kirim link, harus ngapain \u2014 tanya aku aja di sini, aku bantu step by step.",
 };
 
 const SUGGESTIONS = [
@@ -27,7 +27,7 @@ function renderContent(content: string) {
   ));
 }
 
-export function NimzzAI() {
+export function KyamzAI() {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<ChatMessage[]>([INITIAL_MESSAGE]);
   const [input, setInput] = useState("");
@@ -74,7 +74,7 @@ export function NimzzAI() {
     setStreamingText("");
 
     try {
-      const response = await fetch("/api/nimzz-ai", {
+      const response = await fetch("/api/kyamz-ai", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ messages: newMessages.slice(-10) }),
@@ -143,7 +143,7 @@ export function NimzzAI() {
           <div className="flex items-center justify-between border-b border-border bg-surface px-4 py-3">
             <div className="flex items-center gap-2">
               <span className="size-2 rounded-full bg-green-500" />
-              <h4 className="text-sm font-semibold">Nimzz AI</h4>
+              <h4 className="text-sm font-semibold">Kyamz AI</h4>
             </div>
             <div className="flex items-center gap-1">
               <button
@@ -213,7 +213,7 @@ export function NimzzAI() {
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder={isLoading ? "Nimzz AI lagi mikir..." : "Tulis pertanyaanmu..."}
+              placeholder={isLoading ? "Kyamz AI lagi mikir..." : "Tulis pertanyaanmu..."}
               disabled={isLoading}
               className="flex-1 rounded-md border border-input bg-transparent px-3 py-2 text-sm shadow-sm placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
             />
@@ -226,7 +226,7 @@ export function NimzzAI() {
 
       <button
         onClick={() => setIsOpen((v) => !v)}
-        aria-label={isOpen ? "Tutup Nimzz AI" : "Buka Nimzz AI"}
+        aria-label={isOpen ? "Tutup Kyamz AI" : "Buka Kyamz AI"}
         className="flex size-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform hover:scale-105 active:scale-95"
       >
         <i
