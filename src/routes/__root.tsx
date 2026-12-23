@@ -196,7 +196,7 @@ function RootComponent() {
         <Footer />
         <BottomNav />
       </div>
-      <NimzzAI />
+      <KyamzAI />
       <Toaster />
     </QueryClientProvider>
   );
